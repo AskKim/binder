@@ -7,7 +7,7 @@
  * under `Unspecified`; the Animal model stores the cage section in `cageLocation`, so `cageSection` accepts
  * either field and falls back to `cageLocation`.
  */
-import { escapeSafeHtml } from './inputSanitization';
+import { escapeSafeHtml } from '@askkim/pedigree-host/domain/inputSanitization';
 
 export type BinderDividerGroupBy = 'breed' | 'sex' | 'cageSection';
 

@@ -8,10 +8,10 @@
  * Moved verbatim out of `src/domain/binderSections.ts` (R10(a), fifth file); the barrel re-exports `buildBinderSpeciesOverviewHtml`.
  */
 
-import { isCageOccupyingAnimal, normalizeCageLabelKey } from '../alerts';
-import { escapeSafeHtml as escapeHtml } from '../inputSanitization';
-import type { Animal } from '../models';
-import { formatReadableDate, formatSexForSpecies, localDayIso } from '../models';
+import { isCageOccupyingAnimal, normalizeCageLabelKey } from '@askkim/pedigree-host/domain/alerts';
+import { escapeSafeHtml as escapeHtml } from '@askkim/pedigree-host/domain/inputSanitization';
+import type { Animal } from '@askkim/pedigree-host/domain/models';
+import { formatReadableDate, formatSexForSpecies, localDayIso } from '@askkim/pedigree-host/domain/models';
 import { sanitizeSpeciesMemo } from '../speciesMemo';
 import { escapeMultilineHtml } from './shared';
 import type { BinderSectionContext } from './types';

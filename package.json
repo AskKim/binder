@@ -1,6 +1,6 @@
 {
   "name": "@askkim/binder",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": false,
   "description": "Route-less Printable Binder options panel, divider tabs, binder sections, and ink-saver print controls for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",

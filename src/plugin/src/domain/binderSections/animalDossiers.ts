@@ -12,11 +12,11 @@ import {
   analyzeAnimalCarrierLineage,
   formatClearedProofBadge,
   getAnimalCarrierDisclosures,
-} from '../carrierGenetics';
-import { formatGenotypeArray } from '../geneticsEngine';
+} from '@askkim/pedigree-host/domain/carrierGenetics';
+import { formatGenotypeArray } from '@askkim/pedigree-host/domain/geneticsEngine';
 import { formatGrandChampionNumber } from '../grandChampionLabel';
-import { escapeSafeHtml as escapeHtml } from '../inputSanitization';
-import { formatReadableDate, formatSexForSpecies, formatWeight } from '../models';
+import { escapeSafeHtml as escapeHtml } from '@askkim/pedigree-host/domain/inputSanitization';
+import { formatReadableDate, formatSexForSpecies, formatWeight } from '@askkim/pedigree-host/domain/models';
 import { formatKeeperBreedingStatus } from '../pairingLabel';
 import { computeAnimalShowSummary, formatLegCount } from '../showResults';
 import { binderPhotoUrl, escapeMultilineHtml, renderPedigreeTableHtml } from './shared';

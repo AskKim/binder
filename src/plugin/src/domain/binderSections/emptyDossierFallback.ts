@@ -8,7 +8,7 @@
  * Moved verbatim out of `src/domain/binderSections.ts` (R10(a), fifth file); the barrel re-exports `buildBinderEmptyDossierFallback`.
  */
 
-import { escapeSafeHtml as escapeHtml } from '../inputSanitization';
+import { escapeSafeHtml as escapeHtml } from '@askkim/pedigree-host/domain/inputSanitization';
 import type { BinderSectionContext } from './types';
 
 /** The notice printed when the selected scope holds no animals. */

@@ -37,13 +37,13 @@ import {
   ShowEvent,
   SpeciesProfile,
   todayDateIso,
-} from './models';
-import { buildSpeciesHerdMap, createSpeciesCoiEvaluator } from './pedigreeCalculator';
+} from '@askkim/pedigree-host/domain/models';
+import { buildSpeciesHerdMap, createSpeciesCoiEvaluator } from '@askkim/pedigree-host/domain/pedigreeCalculator';
 import { formatGrandChampionNumber } from './grandChampionLabel';
 import { formatLegCount, mergeEnteredAnimalIdsWithResults } from './showResults';
 
-import { slugifySegment } from './inputSanitization';
-import { CustomThemeColors, DEFAULT_WARM_THEME_COLORS } from './themePalette';
+import { slugifySegment } from '@askkim/pedigree-host/domain/inputSanitization';
+import { CustomThemeColors, DEFAULT_WARM_THEME_COLORS } from '@askkim/pedigree-host/domain/themePalette';
 import {
   P_BLACK,
   P_HAIRLINE,
@@ -56,7 +56,7 @@ import {
   P_ZINC900,
 } from './themePaletteBinder';
 import { ensurePrintInkHex } from './pedigreePrintStyles';
-import { defaultHtmlMetaTags, renderHtmlDocument } from '@engine/render/htmlDocument';
+import { defaultHtmlMetaTags, renderHtmlDocument } from '@askkim/offline-pwa-engine/engine/render/htmlDocument';
 import {
   buildBinderAnimalDossiersHtml,
   buildBinderCoverPageHtml,

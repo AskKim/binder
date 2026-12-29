@@ -8,7 +8,7 @@
  * Moved verbatim out of `src/domain/binderSections.ts` (R10(a), fifth file); the barrel re-exports them.
  */
 
-import type { getSpeciesIdentifierLabels } from '../models';
+import type { getSpeciesIdentifierLabels } from '@askkim/pedigree-host/domain/models';
 import type {
   Animal,
   AnimalPhoto,
@@ -19,8 +19,8 @@ import type {
   SpeciesProfile,
   WeightUnit,
   WorkspaceSettings,
-} from '../models';
-import type { CoiAnalysis } from '../pedigreeCalculator';
+} from '@askkim/pedigree-host/domain/models';
+import type { CoiAnalysis } from '@askkim/pedigree-host/domain/pedigreeCalculator';
 
 /** Color PS paper mode: workspace accents on white paper, or pure black ink. */
 export type BinderColorMode = 'color' | 'ink_saver';

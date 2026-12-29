@@ -8,18 +8,18 @@
  * Moved verbatim out of `src/domain/binderSections.ts` (R10(a), fifth file); the barrel re-exports `escapeHtml` and `renderBinderDocumentStyles`, and the section builders import the shared helpers from here.
  */
 
-import { buildPedigreeSubjectGenetics } from '../carrierGenetics';
+import { buildPedigreeSubjectGenetics } from '@askkim/pedigree-host/domain/carrierGenetics';
 import { formatGrandChampionNumber } from '../grandChampionLabel';
-import { escapeSafeHtml as escapeHtml, sanitizeSafeRasterImageDataUrl } from '../inputSanitization';
+import { escapeSafeHtml as escapeHtml, sanitizeSafeRasterImageDataUrl } from '@askkim/pedigree-host/domain/inputSanitization';
 export { escapeHtml };
-import type { Animal, AnimalPhoto, SpeciesProfile, WeightUnit, WorkspaceSettings } from '../models';
-import { formatReadableDate, formatSexForSpecies, formatWeight } from '../models';
+import type { Animal, AnimalPhoto, SpeciesProfile, WeightUnit, WorkspaceSettings } from '@askkim/pedigree-host/domain/models';
+import { formatReadableDate, formatSexForSpecies, formatWeight } from '@askkim/pedigree-host/domain/models';
 import { renderPedigreeAncestorCell } from '../pedigreeAncestorCell';
 import {
   buildPedigreeSlots,
   getPedigreeCompletenessSummary,
-} from '../pedigreeCalculator';
-import type { CoiAnalysis, PedigreeSlot } from '../pedigreeCalculator';
+} from '@askkim/pedigree-host/domain/pedigreeCalculator';
+import type { CoiAnalysis, PedigreeSlot } from '@askkim/pedigree-host/domain/pedigreeCalculator';
 import { formatLegCount } from '../showResults';
 import type { ResolvedBinderPalette } from './types';
 

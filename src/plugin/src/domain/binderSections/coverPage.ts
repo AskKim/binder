@@ -8,8 +8,8 @@
  * Moved verbatim out of `src/domain/binderSections.ts` (R10(a), fifth file); the barrel re-exports `buildBinderCoverPageHtml`.
  */
 
-import { escapeSafeHtml as escapeHtml } from '../inputSanitization';
-import { localDayIso } from '../models';
+import { escapeSafeHtml as escapeHtml } from '@askkim/pedigree-host/domain/inputSanitization';
+import { localDayIso } from '@askkim/pedigree-host/domain/models';
 import { UNIT_LABELS } from './shared';
 import type { BinderSectionContext } from './types';
 

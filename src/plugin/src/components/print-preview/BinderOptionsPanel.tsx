@@ -7,7 +7,7 @@
  */
 import { useEffect, useId, useMemo, useState, type RefObject } from 'react';
 import type { BinderOptions } from '../../domain/binder';
-import type { Animal } from '../../domain/models';
+import type { Animal } from '@askkim/pedigree-host/domain/models';
 import {
   buildBinderDividerTabsFragment,
   groupBinderDividerAnimals,

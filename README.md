@@ -2,7 +2,7 @@
 
 Route-less Printable Binder options panel, divider tabs, binder sections, and ink-saver print controls for The Free Pedigree Project.
 
-- **Version:** `0.1.0-alpha.1` (Alpha V1)
+- **Version:** `0.1.0-alpha.3` (Alpha V1)
 - **Module ID:** `binder`
 - **Kind:** `panel`
 - **Default status:** `hidden`
@@ -22,21 +22,12 @@ Extracted verbatim under `src/plugin/` (11 file(s)). The compiled package entryp
 
 ## Host-Supplied Dependencies (Not Yet Extracted)
 
-These imports are resolved by the host app (`AskKim/A3-5` / `AskKim/Pedigree`) during app bundling:
-
-- `@domain/alerts`
-- `@domain/carrierGenetics`
-- `@domain/geneticsEngine`
 - `@domain/grandChampionLabel`
-- `@domain/inputSanitization`
-- `@domain/models`
 - `@domain/pairingLabel`
 - `@domain/pedigreeAncestorCell`
-- `@domain/pedigreeCalculator`
 - `@domain/pedigreePrintStyles`
 - `@domain/showResults`
 - `@domain/speciesMemo`
-- `@domain/themePalette`
 - `ModuleOwned`
 
 ## Workflows
