@@ -20,21 +20,15 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/binder',
-  version: '0.1.0-alpha.1',
+  version: '0.1.0-alpha.2',
   moduleId: 'binder',
   kind: 'panel',
   title: 'Printable Binder Plugin',
   defaultStatus: 'hidden',
   hostDependencies: Object.freeze([
-  "@domain/alerts",
-  "@domain/carrierGenetics",
-  "@domain/geneticsEngine",
   "@domain/grandChampionLabel",
-  "@domain/inputSanitization",
-  "@domain/models",
   "@domain/pairingLabel",
   "@domain/pedigreeAncestorCell",
-  "@domain/pedigreeCalculator",
   "@domain/pedigreePrintStyles",
   "@domain/showResults",
   "@domain/speciesMemo",
