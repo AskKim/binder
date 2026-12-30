@@ -1,6 +1,6 @@
 {
   "name": "@askkim/binder",
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.4",
   "private": false,
   "description": "Route-less Printable Binder options panel, divider tabs, binder sections, and ink-saver print controls for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -25,7 +25,15 @@
       "types": "./dist/pluginManifest.d.ts",
       "import": "./dist/pluginManifest.js"
     },
-    "./source/*": "./src/plugin/*"
+    "./source/*": "./src/plugin/*",
+    "./binderDividerTabs": {
+      "types": "./src/binderDividerTabs.ts",
+      "import": "./src/binderDividerTabs.ts"
+    },
+    "./themePaletteBinder": {
+      "types": "./src/themePaletteBinder.ts",
+      "import": "./src/themePaletteBinder.ts"
+    }
   },
   "files": [
     "dist",
